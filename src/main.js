@@ -7,6 +7,8 @@ import {
   SERVICE_PACKAGES,
   FAQS,
 } from './data/store.js';
+import { GALLERY_PHOTOS } from './data/gallery.js';
+import { createLightboxController, renderGalleryGrid } from './gallery.js';
 
 /**
  * Helper to create an element cleanly with attributes and children.
@@ -44,7 +46,7 @@ let activeBatteryId = BATTERY_GROUPS[0].id;
  * 1. Hydrate static text bindings from STORE_CONFIG
  */
 function hydrateStoreBindings() {
-  document.title = `${STORE_CONFIG.fullName} — Two-Wheelers, Batteries & Authorized Service`;
+  document.title = `${STORE_CONFIG.fullName} — E-Bikes, Two-Wheelers, Batteries & Service`;
 
   document.querySelectorAll('[data-bind]').forEach((node) => {
     const key = node.dataset.bind;
@@ -61,12 +63,22 @@ function hydrateStoreBindings() {
   });
 
   const callLink = document.getElementById('visit-call-link');
-  if (callLink) callLink.href = `tel:${STORE_CONFIG.phoneHref}`;
+  if (callLink) {
+    if (STORE_CONFIG.phoneHref) {
+      callLink.href = `tel:${STORE_CONFIG.phoneHref}`;
+    } else {
+      callLink.hidden = true;
+    }
+  }
 
   const waLink = document.getElementById('visit-wa-link');
   if (waLink) {
-    const msg = encodeURIComponent(`Hello ${STORE_CONFIG.fullName}, I would like details about your two-wheelers / batteries / service.`);
-    waLink.href = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${msg}`;
+    if (STORE_CONFIG.whatsappNumber) {
+      const msg = encodeURIComponent(`Hello ${STORE_CONFIG.fullName}, I would like details about your e-bikes / two-wheelers / batteries / service.`);
+      waLink.href = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${msg}`;
+    } else {
+      waLink.hidden = true;
+    }
   }
 
   const yearEl = document.getElementById('copyright-year');
@@ -98,6 +110,10 @@ function hydrateStoreBindings() {
       el('div', {}, [el('strong', {}, `${h.days}: `), h.time])
     );
 
+    const phoneNode = STORE_CONFIG.phoneHref
+      ? el('a', { href: `tel:${STORE_CONFIG.phoneHref}` }, STORE_CONFIG.phoneDisplay)
+      : document.createTextNode(STORE_CONFIG.phoneDisplay);
+
     contactList.replaceChildren(
       el('div', { className: 'contact-item' }, [
         el('dt', {}, 'Showroom Address'),
@@ -105,7 +121,7 @@ function hydrateStoreBindings() {
       ]),
       el('div', { className: 'contact-item' }, [
         el('dt', {}, 'Phone & WhatsApp'),
-        el('dd', {}, [el('a', { href: `tel:${STORE_CONFIG.phoneHref}` }, STORE_CONFIG.phoneDisplay)]),
+        el('dd', {}, [phoneNode]),
       ]),
       el('div', { className: 'contact-item' }, [
         el('dt', {}, 'Opening Hours'),
@@ -113,7 +129,7 @@ function hydrateStoreBindings() {
       ]),
       el('div', { className: 'contact-item' }, [
         el('dt', {}, 'Divisions'),
-        el('dd', {}, 'New Two-Wheelers · Bike & CPU/UPS Batteries · Partner-Brand Workshop'),
+        el('dd', {}, 'E-Bikes & Two-Wheelers · Bike & CPU/UPS Batteries · Partner-Brand Repairs'),
       ])
     );
   }
@@ -629,12 +645,19 @@ function initDialogs() {
       .filter(Boolean)
       .join('\n');
 
-    const waHref = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
     feedback.className = 'form-feedback is-success';
-    feedback.replaceChildren(
-      document.createTextNode('✓ Enquiry ready! Tap below to send it straight to the showroom WhatsApp desk: '),
-      el('a', { href: waHref, target: '_blank', rel: 'noopener noreferrer', className: 'wa-ready-link' }, 'Open WhatsApp Message →')
-    );
+    if (STORE_CONFIG.whatsappNumber) {
+      const waHref = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+      feedback.replaceChildren(
+        document.createTextNode('✓ Enquiry ready! Tap below to send it straight to the showroom WhatsApp desk: '),
+        el('a', { href: waHref, target: '_blank', rel: 'noopener noreferrer', className: 'wa-ready-link' }, 'Open WhatsApp Message →')
+      );
+    } else {
+      feedback.replaceChildren(
+        document.createTextNode('✓ Enquiry note prepared! Add the store WhatsApp number in src/data/store.js to enable direct WhatsApp chat, or '),
+        el('a', { href: STORE_CONFIG.mapsUrl, target: '_blank', rel: 'noopener noreferrer', className: 'wa-ready-link' }, 'Open Momin E-bike and Batteries on Google Maps →')
+      );
+    }
   });
 }
 
@@ -675,6 +698,19 @@ function initScrollFallbacks() {
   }
 }
 
+/* Home Gallery Preview */
+function initHomeGallery() {
+  const grid = document.getElementById('home-gallery-grid');
+  const viewAllBtn = document.getElementById('gallery-view-all-btn');
+  if (!grid || !GALLERY_PHOTOS.length) return;
+  const preview = GALLERY_PHOTOS.slice(0, 6);
+  const lightbox = createLightboxController(GALLERY_PHOTOS);
+  renderGalleryGrid(grid, preview, lightbox.openAt);
+  if (viewAllBtn) {
+    viewAllBtn.textContent = `View All ${GALLERY_PHOTOS.length} Photos →`;
+  }
+}
+
 /* Boot */
 hydrateStoreBindings();
 renderPartnerBrands();
@@ -684,4 +720,5 @@ renderBatteries();
 renderWorkshopAndFaq();
 initEligibilityChecker();
 initDialogs();
+initHomeGallery();
 initScrollFallbacks();

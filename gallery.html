@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Momin E-bike and Batteries</title>
+  <meta name="description" content="Photo gallery for Momin E-bike and Batteries featuring all photos from our Google Maps store listing.">
+  <meta name="theme-color" content="#111315">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%23111315' stroke='%23C88A1E' stroke-width='2'/%3E%3Cpath d='M10 26L17 10H22L18 18H25L15 28L17.5 20H12L10 26Z' fill='%23D6361F'/%3E%3Ccircle cx='25.5' cy='11.5' r='2.5' fill='%23C88A1E'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./src/styles/tokens.css">
+  <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#main-content">Skip to gallery photos</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="./index.html" aria-label="Momin E-bike and Batteries — Home">
+        <svg class="brand-logo" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="4" fill="#111315" stroke="#C88A1E" stroke-width="1.5"/>
+          <path d="M10 26L17 10H22L18 18H25L15 28L17.5 20H12L10 26Z" fill="#D6361F"/>
+          <circle cx="25.5" cy="11.5" r="2.5" fill="#C88A1E"/>
+        </svg>
+        <span class="brand-wordmark">
+          <strong data-bind="brandName">MOMIN E-BIKE</strong>
+          <span data-bind="brandSuffix">AND BATTERIES</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="./index.html#lineup">Lineup</a></li>
+          <li><a href="./index.html#batteries">Batteries</a></li>
+          <li><a href="./index.html#policy">Service Policy</a></li>
+          <li><a href="./index.html#workshop">Workshop</a></li>
+          <li><a href="./gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="./index.html#visit">Visit Store</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" id="header-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+          Directions
+        </a>
+        <button type="button" class="menu-toggle" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav-drawer" class="nav-drawer" closedby="any" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <h2 id="drawer-title" class="drawer-heading">Menu</h2>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="Close navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <ul class="drawer-links">
+        <li><a href="./index.html" data-drawer-link>Home Showcase</a></li>
+        <li><a href="./index.html#lineup" data-drawer-link>Two-Wheeler Lineup</a></li>
+        <li><a href="./index.html#batteries" data-drawer-link>Bike &amp; CPU/UPS Batteries</a></li>
+        <li><a href="./index.html#policy" data-drawer-link>Brand-Exclusive Policy</a></li>
+        <li><a href="./index.html#workshop" data-drawer-link>Service Workshop</a></li>
+        <li><a href="./gallery.html" data-drawer-link aria-current="page">Photo Gallery</a></li>
+        <li><a href="./index.html#visit" data-drawer-link>Visit Store</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <a class="btn btn-primary btn-block" id="drawer-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+        Open in Google Maps
+      </a>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <section class="gallery-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow-light">
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+          <span>Google Maps Store Photos</span>
+        </p>
+        <div class="gallery-hero-row">
+          <div>
+            <h1 class="section-title section-title-light gallery-page-title">Photo Gallery</h1>
+            <p class="gallery-hero-lead">
+              Store, bike, and battery photos from <span data-bind="fullName">Momin E-bike and Batteries</span>. Click any photo to view it full size.
+            </p>
+          </div>
+          <div class="gallery-hero-actions">
+            <span class="gallery-count-pill" id="gallery-count">0 Photos</span>
+            <a class="btn btn-outline-light btn-sm" id="gallery-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+              View on Google Maps ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alabaster" aria-label="Store photo gallery">
+      <div class="container">
+        <div class="gallery-grid" id="full-gallery-grid"></div>
+        <div class="gallery-back-row">
+          <a href="./index.html" class="btn btn-outline-dark">← Back to Showroom Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark brand-mark-footer" href="./index.html">
+            <svg class="brand-logo" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#111315" stroke="#C88A1E" stroke-width="1.5"/>
+              <path d="M10 26L17 10H22L18 18H25L15 28L17.5 20H12L10 26Z" fill="#D6361F"/>
+              <circle cx="25.5" cy="11.5" r="2.5" fill="#C88A1E"/>
+            </svg>
+            <span class="brand-wordmark">
+              <strong data-bind="brandName">MOMIN E-BIKE</strong>
+              <span data-bind="brandSuffix">AND BATTERIES</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-bind="shortSummary"></p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html#lineup">Two-Wheeler Lineup</a></li>
+            <li><a href="./index.html#batteries">Bike &amp; CPU/UPS Batteries</a></li>
+            <li><a href="./index.html#policy">Brand-Exclusive Policy</a></li>
+            <li><a href="./index.html#workshop">Workshop &amp; Packages</a></li>
+            <li><a href="./gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Location</h3>
+          <p class="footer-address" id="footer-address"></p>
+          <a class="footer-map-cta" id="footer-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+            Directions on Google Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="copyright-year">2026</span> <span data-bind="fullName">Momin E-bike and Batteries</span>. All rights reserved.</p>
+        <p class="footer-disclaimer">Photos displayed from the store's Google Maps listing.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox Dialog -->
+  <dialog id="lightbox-dialog" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span class="mono-label" id="lightbox-counter">1 / 1</span>
+        <span id="lightbox-caption" class="lightbox-caption">Store Photo</span>
+      </div>
+      <div class="lightbox-topbar-actions">
+        <a id="lightbox-open-raw" class="btn btn-outline-light btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open Original ↗</a>
+        <form method="dialog">
+          <button type="submit" class="icon-btn" aria-label="Close photo viewer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+      <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer">
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="./src/gallery.js"></script>
+</body>
+</html>

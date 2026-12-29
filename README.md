@@ -1,47 +1,33 @@
-# Motorcycle Store & Battery Showcase Website
+# Momin E-bike and Batteries
 
-A fast, responsive showcase website built for a two-wheeler motorcycle dealership that also stocks **bike & CPU/UPS backup batteries** and provides **repairs exclusively for the companies they sell**.
+Showcase website and photo gallery for **Momin E-bike and Batteries** (Nighoj, Parner, Ahmednagar, Maharashtra) — featuring two-wheelers & e-bikes, **bike & CPU/UPS backup batteries**, **brand-exclusive repairs**, and a dedicated **Gallery** page with store photos from Google Maps.
+
+## Live Links
+
+- **Live Website (GitHub Pages):** https://pranav-6944.github.io/momin-ebike-and-batteries/
+- **Repository:** https://github.com/pranav-6944/momin-ebike-and-batteries
 
 ## Tech Stack
 
-- **Vite 6** — blazing-fast dev server and static production build (`dist/`)
-- **Semantic HTML5** — native `<dialog closedby="any">` modals, exclusive `<details name="faq">` accordion, accessible ARIA tablists
-- **Modern Vanilla CSS** — strict 4-color design token system (`tokens.css`), `color-mix(in oklab, ...)`, CSS scroll-driven shrinking header & entry reveals with reduced-motion and forced-colors support
-- **Vanilla ES Modules** — single source of truth in `src/data/store.js` with zero framework bloat
+- **Vite 6** (multi-page build for `index.html` + `gallery.html`)
+- **Semantic HTML5** — native `<dialog closedby="any">` modals & fullscreen lightbox, exclusive `<details name="faq">` accordion, accessible ARIA tablists
+- **Modern Vanilla CSS** — strict 4-color token system (`#111315`, `#F5F3EE`, `#D6361F`, `#C88A1E`), `color-mix(in oklab, ...)`, scroll-driven header & reveal animations
+- **Vanilla ES Modules** — single source of truth in `src/data/store.js` and `src/data/gallery.js`
 
-## 4-Color Palette
+## Gallery Photos
 
-| Role | Color | Hex |
-| :--- | :--- | :--- |
-| Primary Dark / Ink | Obsidian Asphalt | `#111315` |
-| Primary Light / Surface | Showroom Alabaster | `#F5F3EE` |
-| Motorsport Action Accent | Ignition Vermilion | `#D6361F` |
-| Battery / Hardware Accent | Volt Brass | `#C88A1E` |
+All 10 publicly accessible photos from the [Google Maps listing](https://maps.app.goo.gl/RphZqhu4wsR15dL86) are bundled locally under `public/images/gallery/map-01.jpg` through `map-10.jpg` (so signed Google URLs never expire). The remaining 8 of 18 Google Maps photos were gated behind Google sign-in — you can add them anytime by placing `map-11.jpg` .. `map-18.jpg` in `public/images/gallery/` and bumping the array length in `src/data/gallery.js`.
 
-## Customizing With Client Store Details
+## Customizing Store Details
 
-Edit **one file**: [`src/data/store.js`](src/data/store.js)
+Edit [`src/data/store.js`](src/data/store.js) to fill in:
+- `phoneDisplay` / `phoneHref` / `whatsappNumber` once confirmed with the owner
+- Exact `PARTNER_BRANDS`, `BIKES`, indicative pricing, and opening days/hours
 
-- `STORE_CONFIG` — Store name, address lines, phone number, WhatsApp number (`91XXXXXXXXXX`), opening hours, and Google Maps link (`https://maps.app.goo.gl/RphZqhu4wsR15dL86`).
-- `PARTNER_BRANDS` — Exact two-wheeler companies sold by the client. The **Repair Eligibility Checker** and **Enquiry Form** automatically sync with this list.
-- `BIKES` — Featured showroom models, indicative pricing, specs, and photo paths.
-- `BATTERY_GROUPS` — Bike/scooter, CPU & UPS, and inverter battery tiers.
-- `SERVICE_PACKAGES` / `WORKFLOW_STEPS` / `FAQS` — Workshop offerings and policies.
-
-Replace images inside `public/images/` whenever you have real store photographs (keep filenames or update paths in `src/data/store.js`).
-
-## Local Development
+## Development & Build
 
 ```bash
 npm install
 npm run dev
-```
-
-## Production Build
-
-```bash
 npm run build
-npm run preview
 ```
-
-Deploys out of the box to **GitHub Pages**, **Cloudflare Pages**, **Vercel**, or **Netlify** from `dist/`.
