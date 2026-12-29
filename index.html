@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Moto &amp; Battery — Two-Wheelers, Batteries &amp; Authorized Service</title>
+  <meta name="description" content="Explore new two-wheeler motorcycles and scooters, genuine bike and CPU/UPS backup batteries, and authorized workshop servicing exclusively for the brands we sell.">
+  <meta name="theme-color" content="#111315">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%23111315' stroke='%23C88A1E' stroke-width='2'/%3E%3Cpath d='M10 26L17 10H22L18 18H25L15 28L17.5 20H12L10 26Z' fill='%23D6361F'/%3E%3Ccircle cx='25.5' cy='11.5' r='2.5' fill='%23C88A1E'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./src/styles/tokens.css">
+  <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Apex Moto &amp; Battery — Home">
+        <svg class="brand-logo" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="4" fill="#111315" stroke="#C88A1E" stroke-width="1.5"/>
+          <path d="M10 26L17 10H22L18 18H25L15 28L17.5 20H12L10 26Z" fill="#D6361F"/>
+          <circle cx="25.5" cy="11.5" r="2.5" fill="#C88A1E"/>
+        </svg>
+        <span class="brand-wordmark">
+          <strong data-bind="brandName">APEX MOTO</strong>
+          <span data-bind="brandSuffix">&amp; BATTERY</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#lineup">Lineup</a></li>
+          <li><a href="#batteries">Batteries</a></li>
+          <li><a href="#policy">Service Policy</a></li>
+          <li><a href="#workshop">Workshop</a></li>
+          <li><a href="#visit">Visit Store</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="header-book-btn" data-open-enquiry="service">
+          Book Service
+        </button>
+        <button type="button" class="menu-toggle" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (native modal dialog) -->
+  <dialog id="mobile-nav-drawer" class="nav-drawer" closedby="any" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <h2 id="drawer-title" class="drawer-heading">Menu</h2>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="Close navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <ul class="drawer-links">
+        <li><a href="#lineup" data-drawer-link>Two-Wheeler Lineup</a></li>
+        <li><a href="#batteries" data-drawer-link>Bike &amp; CPU/UPS Batteries</a></li>
+        <li><a href="#policy" data-drawer-link>Brand-Exclusive Policy</a></li>
+        <li><a href="#workshop" data-drawer-link>Service Workshop</a></li>
+        <li><a href="#visit" data-drawer-link>Visit Store &amp; FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-primary btn-block" data-open-enquiry="service" data-drawer-close>
+        Book Service Slot
+      </button>
+      <a class="btn btn-outline-light btn-block" id="drawer-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+        Open in Google Maps
+      </a>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- HERO SECTION (Obsidian Stage) -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./images/hero-showroom.jpg"
+          alt=""
+          width="1344"
+          height="756"
+          fetchpriority="high"
+          decoding="async"
+          class="hero-img"
+        >
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light">
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+          <span>Showroom · Batteries · Brand-Exclusive Workshop</span>
+        </p>
+
+        <h1 id="hero-title" class="hero-title">
+          Built for the road.<br>
+          Backed by power.
+        </h1>
+
+        <p class="hero-lead">
+          Two-wheeler motorcycles and scooters, dependable batteries for bikes and desktop CPU/UPS systems, and dealership-grade servicing—exclusively for the companies we sell.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#lineup" class="btn btn-primary">
+            Explore Two-Wheelers
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" id="hero-maps-link">
+            Get Directions
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8"/>
+            </svg>
+          </a>
+        </div>
+
+        <dl class="hero-metrics" id="hero-metrics"></dl>
+      </div>
+    </section>
+
+    <!-- PARTNER BRANDS STRIP (Alabaster) -->
+    <section class="brands-strip" aria-labelledby="brands-heading">
+      <div class="container">
+        <div class="brands-strip-inner">
+          <div class="brands-label-block">
+            <h2 id="brands-heading" class="mono-label">Partner Companies We Sell &amp; Repair</h2>
+            <p class="brands-note">Select a brand to jump straight to featured models.</p>
+          </div>
+          <ul class="brands-list" id="partner-brands-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TWO-WHEELER SHOWROOM LINEUP -->
+    <section class="section section-alabaster" id="lineup" aria-labelledby="lineup-title">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span>01 — Showroom Floor</span></p>
+            <h2 id="lineup-title" class="section-title">Two-Wheeler Lineup</h2>
+          </div>
+          <p class="section-desc">
+            From daily high-mileage commuters and urban scooters to performance nakeds and cruisers—every unit ships with genuine delivery support and in-house OEM care.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter two-wheelers by category" id="bike-filter-tabs">
+          <button type="button" class="filter-tab" role="tab" aria-selected="true" data-filter="all">All Models</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="commuter">Commuter</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="sport">Sport &amp; Naked</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="scooter">Scooters</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="cruiser">Cruisers</button>
+        </div>
+
+        <p class="sr-only" aria-live="polite" id="lineup-status"></p>
+
+        <div class="bike-grid" id="bike-grid"></div>
+      </div>
+    </section>
+
+    <!-- BATTERIES DIVISION (Bikes + CPU/UPS + Inverter) -->
+    <section class="section section-warm-stone" id="batteries" aria-labelledby="batteries-title">
+      <div class="container">
+        <div class="batteries-layout">
+          <figure class="batteries-media scroll-reveal">
+            <img
+              src="./images/batteries-ups.jpg"
+              alt="Neatly arranged sealed two-wheeler motorcycle batteries alongside heavy-duty black CPU and UPS inverter backup batteries with brushed brass terminals"
+              width="1152"
+              height="864"
+              loading="lazy"
+              class="frame-img"
+            >
+            <figcaption class="media-caption">
+              <span class="mono-tag mono-brass">READY STOCK</span>
+              <span>Digital voltage check &amp; old-battery exchange at our counter</span>
+            </figcaption>
+          </figure>
+
+          <div class="batteries-content">
+            <p class="eyebrow eyebrow-brass"><span class="eyebrow-rule eyebrow-rule-brass" aria-hidden="true"></span><span>02 — Power Division</span></p>
+            <h2 id="batteries-title" class="section-title">Batteries for Bikes, CPU &amp; UPS</h2>
+            <p class="section-desc">
+              Reliable cranking power for two-wheelers plus sealed maintenance-free backup units for desktop CPU UPS setups, billing counters, routers, and home inverters.
+            </p>
+
+            <div class="battery-tabs" role="tablist" aria-label="Battery application categories" id="battery-tabs"></div>
+
+            <div class="battery-panel" id="battery-panel" role="tabpanel" tabindex="0"></div>
+
+            <div class="battery-cta-row">
+              <button type="button" class="btn btn-brass" data-open-enquiry="battery">
+                Enquire Battery Price &amp; Exchange
+              </button>
+              <span class="inline-meta">Walk-in testing available all working days</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND-EXCLUSIVE REPAIR POLICY -->
+    <section class="section section-alabaster" id="policy" aria-labelledby="policy-title">
+      <div class="container">
+        <div class="policy-header">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span>03 — Quality Standard</span></p>
+          <h2 id="policy-title" class="section-title">We Repair Only the Companies We Sell</h2>
+          <p class="section-desc policy-lead">
+            Instead of patching together mismatched aftermarket parts, our workshop focuses 100% on the two-wheeler brands represented on our showroom floor. That means factory tooling, genuine spares, and warranty-safe workmanship every visit.
+          </p>
+        </div>
+
+        <div class="policy-grid scroll-reveal">
+          <article class="policy-card policy-card-yes">
+            <div class="policy-card-head">
+              <span class="status-icon status-yes" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </span>
+              <h3 class="policy-card-title">Covered in Our Service Bays</h3>
+            </div>
+            <ul class="check-list">
+              <li>Authorized two-wheeler brands sold by our showroom</li>
+              <li>Periodic oil, filter, brake, clutch &amp; chain servicing</li>
+              <li>Genuine OEM replacement parts &amp; factory consumables</li>
+              <li>Battery load diagnostics &amp; charging coil repairs</li>
+              <li>Insurance accidental repair support for partner brands</li>
+            </ul>
+          </article>
+
+          <article class="policy-card policy-card-no">
+            <div class="policy-card-head">
+              <span class="status-icon status-no" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                </svg>
+              </span>
+              <h3 class="policy-card-title">Outside Our Repair Scope</h3>
+            </div>
+            <ul class="check-list cross-list">
+              <li>Two-wheelers from brands we do not represent or sell</li>
+              <li>Unverified third-party engine swaps or custom rewiring</li>
+              <li>Aftermarket non-OEM safety-critical brake parts</li>
+              <li>High-voltage lithium pack rebuilds outside OEM warranty</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Interactive Eligibility Checker -->
+        <div class="eligibility-bar">
+          <div class="eligibility-text">
+            <h3 class="eligibility-title">Check If Your Bike Is Eligible</h3>
+            <p>Select your two-wheeler company below to confirm in-house service eligibility. <em>(Batteries are available for all brands.)</em></p>
+          </div>
+          <div class="eligibility-control">
+            <label for="eligibility-brand-select" class="sr-only">Select your bike brand</label>
+            <select id="eligibility-brand-select" class="select-input">
+              <option value="">Choose a company…</option>
+            </select>
+            <div id="eligibility-result" class="eligibility-result" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE WORKSHOP SHOWCASE (Obsidian Stage) -->
+    <section class="section section-obsidian" id="workshop" aria-labelledby="workshop-title">
+      <div class="container">
+        <div class="workshop-intro">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-rule" aria-hidden="true"></span><span>04 — Authorized Bays</span></p>
+            <h2 id="workshop-title" class="section-title section-title-light">Workshop &amp; Service Process</h2>
+          </div>
+          <button type="button" class="btn btn-primary" data-open-enquiry="service">
+            Request Service Slot
+          </button>
+        </div>
+
+        <figure class="workshop-hero scroll-reveal">
+          <img
+            src="./images/service-workshop.jpg"
+            alt="Spotless authorized two-wheeler service bay with technician inspecting a modern motorcycle on a hydraulic lift beside organized steel tool racks"
+            width="1344"
+            height="756"
+            loading="lazy"
+            class="workshop-img"
+          >
+          <figcaption class="workshop-caption">
+            <span>Dedicated hydraulic lift bays, calibrated torque tooling &amp; digital battery testers.</span>
+          </figcaption>
+        </figure>
+
+        <!-- 4-Step Workflow -->
+        <ol class="workflow-grid" id="workflow-grid"></ol>
+
+        <!-- Service Packages -->
+        <div class="packages-header">
+          <h3 class="subsection-title">Indicative Service Packages</h3>
+          <p class="subsection-note">Final quote confirmed after visual intake inspection. Applicable to partner brands only.</p>
+        </div>
+        <div class="packages-grid" id="packages-grid"></div>
+      </div>
+    </section>
+
+    <!-- VISIT STORE, DIRECTIONS & FAQ -->
+    <section class="section section-alabaster" id="visit" aria-labelledby="visit-title">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-visual-col">
+            <figure class="showroom-frame scroll-reveal">
+              <img
+                src="./images/showroom-exterior.jpg"
+                alt="Contemporary glass-front two-wheeler motorcycle showroom exterior illuminated warmly at dusk"
+                width="1344"
+                height="756"
+                loading="lazy"
+                class="frame-img"
+              >
+              <figcaption class="media-caption">
+                <span class="mono-tag">SHOWROOM &amp; WORKSHOP</span>
+                <span>Drive-in parking &amp; express battery counter</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="visit-details-col">
+            <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span><span>05 — Find Us</span></p>
+            <h2 id="visit-title" class="section-title">Visit the Showroom</h2>
+            <p class="section-desc">
+              Stop by to see ready-stock models, get a quick battery health reading, or book your partner-brand motorcycle for servicing.
+            </p>
+
+            <dl class="contact-list" id="contact-list"></dl>
+
+            <div class="visit-actions">
+              <a class="btn btn-primary" id="visit-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+                Open in Google Maps
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8"/>
+                </svg>
+              </a>
+              <a class="btn btn-outline-dark" id="visit-call-link" href="tel:+919876543210">
+                Call Store
+              </a>
+              <a class="btn btn-outline-dark" id="visit-wa-link" href="#" target="_blank" rel="noopener noreferrer">
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exclusive Native FAQ Accordion -->
+        <div class="faq-section" id="faq">
+          <div class="faq-head">
+            <p class="mono-label">Common Questions</p>
+            <h3 class="subsection-title-dark">Before You Ride In</h3>
+          </div>
+          <section class="faq-list" id="faq-list" aria-label="Frequently asked questions"></section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Obsidian Stage) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark brand-mark-footer" href="#top">
+            <svg class="brand-logo" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#111315" stroke="#C88A1E" stroke-width="1.5"/>
+              <path d="M10 26L17 10H22L18 18H25L15 28L17.5 20H12L10 26Z" fill="#D6361F"/>
+              <circle cx="25.5" cy="11.5" r="2.5" fill="#C88A1E"/>
+            </svg>
+            <span class="brand-wordmark">
+              <strong data-bind="brandName">APEX MOTO</strong>
+              <span data-bind="brandSuffix">&amp; BATTERY</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-bind="shortSummary"></p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#lineup">Two-Wheeler Lineup</a></li>
+            <li><a href="#batteries">Bike &amp; CPU/UPS Batteries</a></li>
+            <li><a href="#policy">Brand-Exclusive Policy</a></li>
+            <li><a href="#workshop">Workshop &amp; Packages</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Actions</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-btn-link" data-open-enquiry="bike">Book a Test Ride</button></li>
+            <li><button type="button" class="footer-btn-link" data-open-enquiry="service">Schedule Brand Service</button></li>
+            <li><button type="button" class="footer-btn-link" data-open-enquiry="battery">Battery Quote / Exchange</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Location</h3>
+          <p class="footer-address" id="footer-address"></p>
+          <a class="footer-map-cta" id="footer-maps-link" href="https://maps.app.goo.gl/RphZqhu4wsR15dL86" target="_blank" rel="noopener noreferrer">
+            Directions on Google Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="copyright-year">2026</span> <span data-bind="fullName">Apex Moto &amp; Battery</span>. All rights reserved.</p>
+        <p class="footer-disclaimer">*Indicative pricing &amp; sample showcase details — verify exact stock, models, and rates at the showroom.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BIKE DETAIL DIALOG (Native <dialog closedby="any">) -->
+  <dialog id="bike-detail-dialog" class="modal-dialog modal-wide" closedby="any" aria-labelledby="bike-dialog-title">
+    <div class="modal-header">
+      <div>
+        <p class="mono-label" id="bike-dialog-brand"></p>
+        <h1 id="bike-dialog-title" class="modal-title"></h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="icon-btn icon-btn-dark" aria-label="Close specifications modal">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div class="modal-body bike-modal-body" id="bike-dialog-content"></div>
+  </dialog>
+
+  <!-- ENQUIRY / BOOKING DIALOG (Native <dialog closedby="any">) -->
+  <dialog id="enquiry-dialog" class="modal-dialog" closedby="any" aria-labelledby="enquiry-dialog-title">
+    <div class="modal-header">
+      <div>
+        <p class="mono-label">Direct Showroom Desk</p>
+        <h1 id="enquiry-dialog-title" class="modal-title">Send an Enquiry</h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="icon-btn icon-btn-dark" aria-label="Close enquiry dialog">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <div class="modal-body">
+      <form id="enquiry-form" class="enquiry-form" novalidate>
+        <div class="form-group">
+          <label for="enquiry-type">How can we help?</label>
+          <select id="enquiry-type" name="enquiryType" class="form-control" autofocus>
+            <option value="service">Book Two-Wheeler Service (Partner Brands Only)</option>
+            <option value="bike">New Bike / Scooter Test Ride &amp; Quote</option>
+            <option value="battery">Battery Enquiry (Bike, CPU/UPS or Inverter)</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="brand-field-group">
+          <label for="enquiry-brand">Two-Wheeler Company</label>
+          <select id="enquiry-brand" name="brand" class="form-control"></select>
+          <p class="form-hint" id="brand-policy-hint">Service bays exclusively handle the partner brands we sell.</p>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" name="name" class="form-control" autocomplete="name" required placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="customer-phone">Phone / WhatsApp</label>
+            <input type="tel" id="customer-phone" name="phone" class="form-control" inputmode="tel" autocomplete="tel" required placeholder="+91 98765 00000">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="enquiry-notes">Model, Battery Ah or Service Notes</label>
+          <textarea id="enquiry-notes" name="notes" rows="3" class="form-control" placeholder="e.g., 12V 7Ah CPU UPS battery replacement, or periodic service for my bike…"></textarea>
+        </div>
+
+        <div id="enquiry-feedback" class="form-feedback" aria-live="polite"></div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary btn-block">Prepare WhatsApp Enquiry</button>
+          <button type="button" class="btn btn-outline-dark btn-block" id="enquiry-cancel-btn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

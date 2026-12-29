@@ -1,0 +1,171 @@
+/*
+ * 4-COLOR DESIGN SYSTEM TOKENS
+ * 1. Obsidian Asphalt (#111315) — primary dark ground & high-contrast ink
+ * 2. Showroom Alabaster (#F5F3EE) — warm concrete light ground & light ink
+ * 3. Ignition Vermilion (#D6361F) — primary motorsport accent & CTAs
+ * 4. Volt Brass (#C88A1E) — battery division & precision hardware accent
+ *
+ * Derived tones use color-mix(in oklab, ...) to stay strictly within this palette
+ * and avoid Chromium oklch neutral-hue bugs.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Core 4 Colors */
+  --obsidian: #111315;
+  --alabaster: #F5F3EE;
+  --vermilion: #D6361F;
+  --brass: #C88A1E;
+
+  /* Derived Surface & Border Tokens */
+  --obsidian-soft: color-mix(in oklab, var(--obsidian) 92%, var(--alabaster));
+  --obsidian-card: color-mix(in oklab, var(--obsidian) 88%, var(--alabaster));
+  --alabaster-warm: color-mix(in oklab, var(--alabaster) 92%, var(--obsidian));
+  --alabaster-pure: color-mix(in oklab, var(--alabaster) 70%, #FFFFFF);
+
+  --ink-primary: var(--obsidian);
+  --ink-secondary: color-mix(in oklab, var(--obsidian) 76%, var(--alabaster));
+  --ink-muted: color-mix(in oklab, var(--obsidian) 62%, var(--alabaster));
+
+  --ink-on-dark: var(--alabaster);
+  --ink-on-dark-muted: color-mix(in oklab, var(--alabaster) 74%, var(--obsidian));
+
+  /* High-Contrast Accessible Text Variants (WCAG >= 4.5:1) */
+  --vermilion-hover: color-mix(in oklab, var(--vermilion) 86%, var(--obsidian));
+  --vermilion-text-light: color-mix(in oklab, var(--vermilion) 80%, var(--obsidian));
+  --brass-hover: color-mix(in oklab, var(--brass) 84%, var(--obsidian));
+  --brass-text-light: color-mix(in oklab, var(--brass) 68%, var(--obsidian));
+
+  /* Hairlines & Borders */
+  --border-light: color-mix(in oklab, var(--obsidian) 16%, transparent);
+  --border-light-strong: color-mix(in oklab, var(--obsidian) 32%, transparent);
+  --border-dark: color-mix(in oklab, var(--alabaster) 18%, transparent);
+  --border-dark-strong: color-mix(in oklab, var(--alabaster) 36%, transparent);
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(3rem, 7vw, 5.75rem);
+  --text-h2: clamp(2.15rem, 4.4vw, 3.5rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 1.85rem);
+  --text-body: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);
+  --text-sm: 0.9rem;
+  --text-xs: 0.78rem;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-pad: clamp(4.25rem, 8vw, 7rem);
+  --header-height-initial: 84px;
+  --header-height-shrunk: 64px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  background-color: var(--alabaster);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: var(--alabaster);
+  color: var(--ink-primary);
+  font-size: var(--text-body);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Keyboard Focus Ring */
+:focus-visible {
+  outline: 2.5px solid var(--vermilion);
+  outline-offset: 3px;
+}
+
+.section-obsidian :focus-visible,
+.site-header :focus-visible,
+.site-footer :focus-visible,
+.hero :focus-visible {
+  outline-color: var(--brass);
+}
+
+/* Forced Colors Mode Support */
+@media (forced-colors: active) {
+  .btn, .filter-tab, .policy-card, .bike-card, .package-card, .battery-tab, .modal-dialog {
+    border: 1px solid CanvasText;
+  }
+  .btn-primary, .btn-brass {
+    forced-color-adjust: auto;
+  }
+}
+
+/* Accessibility Utilities */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 200;
+  background: var(--obsidian);
+  color: var(--alabaster);
+  padding: 0.75rem 1.25rem;
+  border: 2px solid var(--brass);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
