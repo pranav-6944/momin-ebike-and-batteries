@@ -1996,3 +1996,23 @@ dialog::backdrop {
   }
 }
 
+.footer-contact-links {
+  display: grid;
+  justify-items: start;
+  gap: 0.45rem;
+}
+
+.footer-contact-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--alabaster);
+  text-decoration: none;
+  transition: color 150ms var(--ease-out);
+}
+
+.footer-contact-link:hover {
+  color: var(--brass);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+

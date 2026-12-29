@@ -156,6 +156,18 @@ if (document.body.dataset.page === 'gallery') {
     footerAddr.replaceChildren(...nodes);
   }
 
+  const footerPhone = document.getElementById('footer-phone-link');
+  if (footerPhone && STORE_CONFIG.phoneHref) {
+    footerPhone.href = `tel:${STORE_CONFIG.phoneHref}`;
+    footerPhone.textContent = STORE_CONFIG.phoneDisplay;
+  }
+
+  const footerWa = document.getElementById('footer-wa-link');
+  if (footerWa && STORE_CONFIG.whatsappNumber) {
+    const msg = encodeURIComponent(`Hello ${STORE_CONFIG.fullName}, I saw your gallery and have an enquiry.`);
+    footerWa.href = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${msg}`;
+  }
+
   const lightbox = createLightboxController(GALLERY_PHOTOS);
   renderGalleryGrid(document.getElementById('full-gallery-grid'), GALLERY_PHOTOS, lightbox.openAt);
 

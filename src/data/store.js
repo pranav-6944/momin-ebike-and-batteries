@@ -13,9 +13,9 @@ export const STORE_CONFIG = {
   shortSummary:
     'Electric two-wheelers, bikes, genuine batteries for bikes and desktop CPU/UPS systems, and repairs exclusively for the companies we sell — near Bus Stop, Nighoj.',
   mapsUrl: 'https://maps.app.goo.gl/RphZqhu4wsR15dL86',
-  phoneDisplay: 'Not listed online — update in store.js',
-  phoneHref: '', // Set e.g. '+919876543210' once owner confirms number
-  whatsappNumber: '', // Digits only with country code e.g. '919876543210'
+  phoneDisplay: '+91 98609 29294',
+  phoneHref: '+919860929294',
+  whatsappNumber: '919860929294',
   addressLines: [
     'Nighoj Shirur Road, Parner, Near Bus Stop',
     'Nighoj, Ahmednagar, Maharashtra 414306, India',

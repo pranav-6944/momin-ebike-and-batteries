@@ -134,7 +134,7 @@ function hydrateStoreBindings() {
     );
   }
 
-  // Footer address
+  // Footer address & contact links
   const footerAddr = document.getElementById('footer-address');
   if (footerAddr) {
     const parts = [];
@@ -143,6 +143,18 @@ function hydrateStoreBindings() {
       if (idx < STORE_CONFIG.addressLines.length - 1) parts.push(el('br'));
     });
     footerAddr.replaceChildren(...parts);
+  }
+
+  const footerPhone = document.getElementById('footer-phone-link');
+  if (footerPhone && STORE_CONFIG.phoneHref) {
+    footerPhone.href = `tel:${STORE_CONFIG.phoneHref}`;
+    footerPhone.textContent = STORE_CONFIG.phoneDisplay;
+  }
+
+  const footerWa = document.getElementById('footer-wa-link');
+  if (footerWa && STORE_CONFIG.whatsappNumber) {
+    const msg = encodeURIComponent(`Hello ${STORE_CONFIG.fullName}, I have an enquiry about e-bikes, batteries, or service.`);
+    footerWa.href = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${msg}`;
   }
 }
 

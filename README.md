@@ -20,8 +20,8 @@ All 10 publicly accessible photos from the [Google Maps listing](https://maps.ap
 
 ## Customizing Store Details
 
-Edit [`src/data/store.js`](src/data/store.js) to fill in:
-- `phoneDisplay` / `phoneHref` / `whatsappNumber` once confirmed with the owner
+Edit [`src/data/store.js`](src/data/store.js) to update:
+- `phoneDisplay` / `phoneHref` / `whatsappNumber` (currently set to `+91 98609 29294`)
 - Exact `PARTNER_BRANDS`, `BIKES`, indicative pricing, and opening days/hours
 
 ## Development & Build
